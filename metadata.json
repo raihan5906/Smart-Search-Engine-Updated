@@ -1,0 +1,8 @@
+
+{
+  "name": "SmartEngine Systems Research",
+  "description": "A low-level research engine built with C-style DSA logic simulations, powered by Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
